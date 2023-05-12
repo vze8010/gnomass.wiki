@@ -1,0 +1,1 @@
+Studying to be a developer. I like artificial intelligence 
